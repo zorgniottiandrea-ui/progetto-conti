@@ -18,6 +18,8 @@ namespace progetto_conti
 
         }
 
+        public object Nome { get; private set; }
+
         private void btn_1_Click(object sender, EventArgs e)
         {
             string[] Nome = { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianna", "Zeri Giulio", "Botti Maria" };
@@ -48,6 +50,98 @@ namespace progetto_conti
                 lst_Saldo.Items.Add(Saldo[i]);
             }
             btn_3.Enabled = false;
+        }
+
+        private void btn_4_Click(object sender, EventArgs e)
+        {
+            string[] Nome = { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianna", "Zeri Giulio", "Botti Maria" };
+            int[] Saldo = { 11534, -2345, 3451, 127, 45673, -13, 3452 };
+
+            lst_contiN.Items.Clear();
+
+            for (int i = 0; i < Saldo.Length; i++)
+            {
+                if (Saldo[i] < 0)
+                {
+                    lst_contiN.Items.Add(Nome[i]);
+                }
+            }
+
+        }
+
+        private void btn_5_Click(object sender, EventArgs e)
+        {
+            string[] Nome = { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianna", "Zeri Giulio", "Botti Maria" };
+            int[] Saldo = { 11534, -2345, 3451, 127, 45673, -13, 3452 };
+
+            lst_contiP.Items.Clear();
+
+            int max = Saldo[0];
+            int posMax = 0;
+
+            for (int i = 1; i < Saldo.Length; i++)
+            {
+                if (Saldo[i] > max)
+                {
+                    max = Saldo[i];
+                    posMax = i;
+                }
+            }
+
+            lst_contiP.Items.Add(Nome[posMax]);
+        }
+
+        private void btn_6_Click(object sender, EventArgs e)
+        {
+            int[] Saldo = { 11534, -2345, 3451, 127, 45673, -13, 3452 };
+
+            lst_media.Items.Clear();
+
+            double somma = 0;
+
+            for (int i = 0; i < Saldo.Length; i++)
+            {
+                somma += Saldo[i];
+            }
+
+            double media = somma / Saldo.Length;
+
+            lst_media.Items.Add(media.ToString("F2"));
+
+
+        }
+
+        private void btn_7_Click(object sender, EventArgs e)
+        {
+            string[] Nome = { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianna", "Zeri Giulio", "Botti Maria" };
+            int[] Saldo = { 11534, -2345, 3451, 127, 45673, -13, 3452 };
+
+            lst_ordineC.Items.Clear();
+
+            for (int i = 0; i < Saldo.Length - 1; i++)
+            {
+                for (int j = i + 1; j < Saldo.Length; j++)
+                {
+                    if (Saldo[i] > Saldo[j])
+                    {
+                        int tempSaldo = Saldo[i];
+                        Saldo[i] = Saldo[j];
+                        Saldo[j] = tempSaldo;
+
+                       
+                        string tempNome = Nome[i];
+                        Nome[i] = Nome[j];
+                        Nome[j] = tempNome;
+                    }
+                }
+            }
+
+            
+            for (int i = 0; i < Nome.Length; i++)
+            {
+                lst_ordineC.Items.Add(Nome[i]);
+            }
+
         }
     }
 }
