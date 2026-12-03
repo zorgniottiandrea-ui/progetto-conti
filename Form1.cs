@@ -12,13 +12,20 @@ namespace progetto_conti
 {
     public partial class Form1 : Form
     {
+        string[] Nome = { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianna", "Zeri Giulio", "Botti Maria" };
+        string[] Numero = { "11264", "99780", "00342", "03419", "34562", "09887", "02341" };
+        int[] Saldo = { 11534, -2345, 3451, 127, 45673, -13, 3452 };
+
+
         public Form1()
         {
             InitializeComponent();
 
         }
 
-        public object Nome { get; private set; }
+        public object Nomi { get; private set; }
+
+
 
         private void btn_1_Click(object sender, EventArgs e)
         {
@@ -142,6 +149,22 @@ namespace progetto_conti
                 lst_ordineC.Items.Add(Nome[i]);
             }
 
+        }
+
+        private void btn_8_Click(object sender, EventArgs e)
+        {
+            int i = lst_Nome.SelectedIndex;
+
+
+            if (i != -1)
+            {
+
+                MessageBox.Show(Nome[i] + " :  " +Numero[i] + ", " + Saldo[i]);
+            }
+            else
+            {
+                MessageBox.Show("Per favore, seleziona prima un cliente dalla lista.");
+            }
         }
     }
 }
