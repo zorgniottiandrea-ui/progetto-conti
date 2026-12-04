@@ -44,12 +44,12 @@
             this.lst_media = new System.Windows.Forms.ListBox();
             this.btn_6 = new System.Windows.Forms.Button();
             this.lbl_4 = new System.Windows.Forms.Label();
-            this.btn_7 = new System.Windows.Forms.Button();
-            this.lst_ordineC = new System.Windows.Forms.ListBox();
-            this.label2 = new System.Windows.Forms.Label();
+            this.lbl_5 = new System.Windows.Forms.Label();
             this.btn_8 = new System.Windows.Forms.Button();
             this.btn_9 = new System.Windows.Forms.Button();
+            this.btn_10 = new System.Windows.Forms.Button();
             this.txt_1 = new System.Windows.Forms.TextBox();
+            this.lbl_6 = new System.Windows.Forms.Label();
             this.SuspendLayout();
             // 
             // lbl_1
@@ -58,7 +58,7 @@
             this.lbl_1.BackColor = System.Drawing.Color.DodgerBlue;
             this.lbl_1.Font = new System.Drawing.Font("Modern No. 20", 24F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lbl_1.ForeColor = System.Drawing.Color.Navy;
-            this.lbl_1.Location = new System.Drawing.Point(261, 9);
+            this.lbl_1.Location = new System.Drawing.Point(243, 9);
             this.lbl_1.Name = "lbl_1";
             this.lbl_1.Size = new System.Drawing.Size(290, 34);
             this.lbl_1.TabIndex = 0;
@@ -69,7 +69,7 @@
             this.lst_Nome.FormattingEnabled = true;
             this.lst_Nome.Location = new System.Drawing.Point(33, 125);
             this.lst_Nome.Name = "lst_Nome";
-            this.lst_Nome.Size = new System.Drawing.Size(145, 95);
+            this.lst_Nome.Size = new System.Drawing.Size(151, 95);
             this.lst_Nome.TabIndex = 1;
             // 
             // lst_Numero
@@ -93,7 +93,7 @@
             this.btn_1.Font = new System.Drawing.Font("Modern No. 20", 8.999999F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn_1.Location = new System.Drawing.Point(33, 96);
             this.btn_1.Name = "btn_1";
-            this.btn_1.Size = new System.Drawing.Size(145, 23);
+            this.btn_1.Size = new System.Drawing.Size(151, 23);
             this.btn_1.TabIndex = 7;
             this.btn_1.Text = "PREMI NOME";
             this.btn_1.UseVisualStyleBackColor = true;
@@ -124,7 +124,7 @@
             // btn_4
             // 
             this.btn_4.Font = new System.Drawing.Font("Modern No. 20", 9.75F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_4.Location = new System.Drawing.Point(625, 71);
+            this.btn_4.Location = new System.Drawing.Point(33, 284);
             this.btn_4.Name = "btn_4";
             this.btn_4.Size = new System.Drawing.Size(151, 44);
             this.btn_4.TabIndex = 10;
@@ -135,7 +135,7 @@
             // lst_contiN
             // 
             this.lst_contiN.FormattingEnabled = true;
-            this.lst_contiN.Location = new System.Drawing.Point(625, 124);
+            this.lst_contiN.Location = new System.Drawing.Point(33, 343);
             this.lst_contiN.Name = "lst_contiN";
             this.lst_contiN.Size = new System.Drawing.Size(151, 95);
             this.lst_contiN.TabIndex = 11;
@@ -163,7 +163,7 @@
             // btn_5
             // 
             this.btn_5.Font = new System.Drawing.Font("Modern No. 20", 9.75F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_5.Location = new System.Drawing.Point(33, 272);
+            this.btn_5.Location = new System.Drawing.Point(243, 285);
             this.btn_5.Name = "btn_5";
             this.btn_5.Size = new System.Drawing.Size(145, 43);
             this.btn_5.TabIndex = 14;
@@ -174,15 +174,15 @@
             // lst_contiP
             // 
             this.lst_contiP.FormattingEnabled = true;
-            this.lst_contiP.Location = new System.Drawing.Point(39, 323);
+            this.lst_contiP.Location = new System.Drawing.Point(243, 343);
             this.lst_contiP.Name = "lst_contiP";
-            this.lst_contiP.Size = new System.Drawing.Size(139, 95);
+            this.lst_contiP.Size = new System.Drawing.Size(145, 95);
             this.lst_contiP.TabIndex = 15;
             // 
             // lst_media
             // 
             this.lst_media.FormattingEnabled = true;
-            this.lst_media.Location = new System.Drawing.Point(242, 323);
+            this.lst_media.Location = new System.Drawing.Point(444, 343);
             this.lst_media.Name = "lst_media";
             this.lst_media.Size = new System.Drawing.Size(146, 95);
             this.lst_media.TabIndex = 16;
@@ -190,7 +190,7 @@
             // btn_6
             // 
             this.btn_6.Font = new System.Drawing.Font("Modern No. 20", 9.75F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_6.Location = new System.Drawing.Point(242, 272);
+            this.btn_6.Location = new System.Drawing.Point(444, 286);
             this.btn_6.Name = "btn_6";
             this.btn_6.Size = new System.Drawing.Size(146, 40);
             this.btn_6.TabIndex = 17;
@@ -208,40 +208,21 @@
             this.lbl_4.TabIndex = 18;
             this.lbl_4.Text = "|\r\n|\r\n|\r\n|\r\n|\r\n|\r\n|\r\n|\r\n|\r\n|\r\n|\r\n|\r\n|\r\n|\r\n|\r\n|\r\n|\r\n|\r\n|";
             // 
-            // btn_7
+            // lbl_5
             // 
-            this.btn_7.Font = new System.Drawing.Font("Modern No. 20", 9.75F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_7.Location = new System.Drawing.Point(437, 251);
-            this.btn_7.Name = "btn_7";
-            this.btn_7.Size = new System.Drawing.Size(153, 66);
-            this.btn_7.TabIndex = 19;
-            this.btn_7.Text = "Premi per vedere i nomi in ordine crescente";
-            this.btn_7.UseVisualStyleBackColor = true;
-            this.btn_7.Click += new System.EventHandler(this.btn_7_Click);
-            // 
-            // lst_ordineC
-            // 
-            this.lst_ordineC.FormattingEnabled = true;
-            this.lst_ordineC.Location = new System.Drawing.Point(437, 323);
-            this.lst_ordineC.Name = "lst_ordineC";
-            this.lst_ordineC.Size = new System.Drawing.Size(153, 95);
-            this.lst_ordineC.TabIndex = 20;
-            // 
-            // label2
-            // 
-            this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Microsoft Sans Serif", 15.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.Location = new System.Drawing.Point(-9, 223);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(812, 25);
-            this.label2.TabIndex = 21;
-            this.label2.Text = "- - - - - - - - - - - - - - - - - - - - - - - - - - - - -- - - - - - -- - - - - -" +
-    " - - - -  - - - - - - - - - - - - - - - - \r\n";
+            this.lbl_5.AutoSize = true;
+            this.lbl_5.Font = new System.Drawing.Font("Microsoft Sans Serif", 14.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_5.Location = new System.Drawing.Point(29, 223);
+            this.lbl_5.Name = "lbl_5";
+            this.lbl_5.Size = new System.Drawing.Size(588, 24);
+            this.lbl_5.TabIndex = 21;
+            this.lbl_5.Text = "- - - - - - - - - - - - - - - - - - - - - - - - - - - - -- - - - - - -- - - - - -" +
+    " - - -  - - - - - - - - ";
             // 
             // btn_8
             // 
             this.btn_8.Font = new System.Drawing.Font("Modern No. 20", 9.75F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_8.Location = new System.Drawing.Point(625, 262);
+            this.btn_8.Location = new System.Drawing.Point(616, 250);
             this.btn_8.Name = "btn_8";
             this.btn_8.Size = new System.Drawing.Size(165, 50);
             this.btn_8.TabIndex = 23;
@@ -252,19 +233,41 @@
             // btn_9
             // 
             this.btn_9.Font = new System.Drawing.Font("Modern No. 20", 9.75F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btn_9.Location = new System.Drawing.Point(625, 323);
+            this.btn_9.Location = new System.Drawing.Point(616, 329);
             this.btn_9.Name = "btn_9";
             this.btn_9.Size = new System.Drawing.Size(165, 49);
             this.btn_9.TabIndex = 24;
             this.btn_9.Text = "Clicca per visualizzare nome e saldo";
             this.btn_9.UseVisualStyleBackColor = true;
+            this.btn_9.Click += new System.EventHandler(this.btn_9_Click);
+            // 
+            // btn_10
+            // 
+            this.btn_10.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btn_10.Location = new System.Drawing.Point(616, 86);
+            this.btn_10.Name = "btn_10";
+            this.btn_10.Size = new System.Drawing.Size(126, 34);
+            this.btn_10.TabIndex = 25;
+            this.btn_10.Text = "Modfica nome";
+            this.btn_10.UseVisualStyleBackColor = true;
+            this.btn_10.Click += new System.EventHandler(this.btn_10_Click);
             // 
             // txt_1
             // 
-            this.txt_1.Location = new System.Drawing.Point(625, 378);
+            this.txt_1.Location = new System.Drawing.Point(616, 170);
             this.txt_1.Name = "txt_1";
-            this.txt_1.Size = new System.Drawing.Size(163, 20);
-            this.txt_1.TabIndex = 25;
+            this.txt_1.Size = new System.Drawing.Size(126, 20);
+            this.txt_1.TabIndex = 26;
+            // 
+            // lbl_6
+            // 
+            this.lbl_6.AutoSize = true;
+            this.lbl_6.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lbl_6.Location = new System.Drawing.Point(613, 135);
+            this.lbl_6.Name = "lbl_6";
+            this.lbl_6.Size = new System.Drawing.Size(173, 16);
+            this.lbl_6.TabIndex = 27;
+            this.lbl_6.Text = "Inserisci un nuovo nome";
             // 
             // Form1
             // 
@@ -272,12 +275,12 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.DodgerBlue;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.lbl_6);
             this.Controls.Add(this.txt_1);
+            this.Controls.Add(this.btn_10);
             this.Controls.Add(this.btn_9);
             this.Controls.Add(this.btn_8);
-            this.Controls.Add(this.label2);
-            this.Controls.Add(this.lst_ordineC);
-            this.Controls.Add(this.btn_7);
+            this.Controls.Add(this.lbl_5);
             this.Controls.Add(this.lbl_4);
             this.Controls.Add(this.btn_6);
             this.Controls.Add(this.lst_media);
@@ -319,12 +322,12 @@
         private System.Windows.Forms.ListBox lst_media;
         private System.Windows.Forms.Button btn_6;
         private System.Windows.Forms.Label lbl_4;
-        private System.Windows.Forms.Button btn_7;
-        private System.Windows.Forms.ListBox lst_ordineC;
-        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Label lbl_5;
         private System.Windows.Forms.Button btn_8;
         private System.Windows.Forms.Button btn_9;
+        private System.Windows.Forms.Button btn_10;
         private System.Windows.Forms.TextBox txt_1;
+        private System.Windows.Forms.Label lbl_6;
     }
 }
 

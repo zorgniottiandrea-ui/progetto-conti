@@ -7,6 +7,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 namespace progetto_conti
 {
@@ -118,38 +119,7 @@ namespace progetto_conti
 
         }
 
-        private void btn_7_Click(object sender, EventArgs e)
-        {
-            string[] Nome = { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianna", "Zeri Giulio", "Botti Maria" };
-            int[] Saldo = { 11534, -2345, 3451, 127, 45673, -13, 3452 };
-
-            lst_ordineC.Items.Clear();
-
-            for (int i = 0; i < Saldo.Length - 1; i++)
-            {
-                for (int j = i + 1; j < Saldo.Length; j++)
-                {
-                    if (Saldo[i] > Saldo[j])
-                    {
-                        int tempSaldo = Saldo[i];
-                        Saldo[i] = Saldo[j];
-                        Saldo[j] = tempSaldo;
-
-                       
-                        string tempNome = Nome[i];
-                        Nome[i] = Nome[j];
-                        Nome[j] = tempNome;
-                    }
-                }
-            }
-
-            
-            for (int i = 0; i < Nome.Length; i++)
-            {
-                lst_ordineC.Items.Add(Nome[i]);
-            }
-
-        }
+       
 
         private void btn_8_Click(object sender, EventArgs e)
         {
@@ -163,8 +133,43 @@ namespace progetto_conti
             }
             else
             {
-                MessageBox.Show("Per favore, seleziona prima un cliente dalla lista.");
+                MessageBox.Show("Per favore, seleziona prima un nome dalla lista.");
             }
         }
+
+        private void btn_9_Click(object sender, EventArgs e)
+        {
+            int i = lst_Numero.SelectedIndex;
+
+
+            if (i != -1)
+            {
+
+                MessageBox.Show(Numero[i] + " :  " + Nome[i] + ", " + Saldo[i]);
+            }
+            else
+            {
+                MessageBox.Show("Per favore, seleziona prima un numero dalla lista.");
+            }
+        }
+
+        private void btn_10_Click(object sender, EventArgs e)
+        {
+            string[] nomi = { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianna", "Zeri Giulio", "Botti Maria" };
+
+            if (lst_Nome.SelectedIndex != -1)
+            {
+                int i = lst_Nome.SelectedIndex;
+
+                nomi[i] = txt_1.Text;
+                lst_Nome.Items[i] = txt_1.Text;
+            }
+            else
+            {
+                MessageBox.Show("Per favore, seleziona prima un nome dalla lista.");
+            }
+        }
+
     }
 }
+
