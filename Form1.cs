@@ -30,7 +30,7 @@ namespace progetto_conti
 
         private void btn_1_Click(object sender, EventArgs e)
         {
-            string[] Nome = { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianna", "Zeri Giulio", "Botti Maria" };
+            
             for (int i = 0; i < Nome.Length; i++)
             {
                 lst_Nome.Items.Add(Nome[i]);
@@ -40,7 +40,7 @@ namespace progetto_conti
 
         private void btn_2_Click(object sender, EventArgs e)
         {
-            string[] Numero = { "11264", "99780", "00342", "03419", "34562", "09887", "02341" };
+            
             for (int i = 0; i < Numero.Length; i++)
             {
                 lst_Numero.Items.Add(Numero[i]);
@@ -52,7 +52,7 @@ namespace progetto_conti
 
         private void btn_3_Click_1(object sender, EventArgs e)
         {
-            string[] Saldo = { "11534", "-2345", "3451", "127", "45673", "-13", "3452" };
+           
             for (int i = 0; i < Saldo.Length; i++)
             {
                 lst_Saldo.Items.Add(Saldo[i]);
@@ -62,8 +62,7 @@ namespace progetto_conti
 
         private void btn_4_Click(object sender, EventArgs e)
         {
-            string[] Nome = { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianna", "Zeri Giulio", "Botti Maria" };
-            int[] Saldo = { 11534, -2345, 3451, 127, 45673, -13, 3452 };
+           
 
             lst_contiN.Items.Clear();
 
@@ -79,9 +78,7 @@ namespace progetto_conti
 
         private void btn_5_Click(object sender, EventArgs e)
         {
-            string[] Nome = { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianna", "Zeri Giulio", "Botti Maria" };
-            int[] Saldo = { 11534, -2345, 3451, 127, 45673, -13, 3452 };
-
+            
             lst_contiP.Items.Clear();
 
             int max = Saldo[0];
@@ -101,7 +98,7 @@ namespace progetto_conti
 
         private void btn_6_Click(object sender, EventArgs e)
         {
-            int[] Saldo = { 11534, -2345, 3451, 127, 45673, -13, 3452 };
+           
 
             lst_media.Items.Clear();
 
@@ -109,7 +106,7 @@ namespace progetto_conti
 
             for (int i = 0; i < Saldo.Length; i++)
             {
-                somma += Saldo[i];
+                somma = somma + Saldo[i];
             }
 
             double media = somma / Saldo.Length;
