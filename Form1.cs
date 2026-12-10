@@ -24,9 +24,6 @@ namespace progetto_conti
 
         }
 
-        public object Nomi { get; private set; }
-
-
 
         private void btn_1_Click(object sender, EventArgs e)
         {
@@ -153,13 +150,11 @@ namespace progetto_conti
 
         private void btn_10_Click(object sender, EventArgs e)
         {
-            string[] nomi = { "Rossi Mario", "Bianchi Luigi", "Belli Giulia", "Dotti Fabio", "Merli Gianna", "Zeri Giulio", "Botti Maria" };
-
             if (lst_Nome.SelectedIndex != -1)
             {
                 int i = lst_Nome.SelectedIndex;
 
-                nomi[i] = txt_1.Text;
+                Nome[i] = txt_1.Text;
                 lst_Nome.Items[i] = txt_1.Text;
             }
             else

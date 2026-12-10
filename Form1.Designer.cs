@@ -126,7 +126,7 @@
             this.btn_4.Font = new System.Drawing.Font("Modern No. 20", 9.75F, ((System.Drawing.FontStyle)((System.Drawing.FontStyle.Bold | System.Drawing.FontStyle.Italic))), System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btn_4.Location = new System.Drawing.Point(33, 284);
             this.btn_4.Name = "btn_4";
-            this.btn_4.Size = new System.Drawing.Size(151, 44);
+            this.btn_4.Size = new System.Drawing.Size(166, 53);
             this.btn_4.TabIndex = 10;
             this.btn_4.Text = "Premi qua per vedere chi ha il saldo negativo";
             this.btn_4.UseVisualStyleBackColor = true;
