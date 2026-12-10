@@ -120,12 +120,13 @@ namespace progetto_conti
 
         private void btn_8_Click(object sender, EventArgs e)
         {
+            
             int i = lst_Nome.SelectedIndex;
 
 
             if (i != -1)
             {
-
+                Nome[i] = lst_Nome.SelectedIndex.ToString();
                 MessageBox.Show(Nome[i] + " :  " +Numero[i] + ", " + Saldo[i]);
             }
             else
@@ -141,7 +142,7 @@ namespace progetto_conti
 
             if (i != -1)
             {
-
+                Nome[i] = lst_Nome.SelectedIndex.ToString();
                 MessageBox.Show(Numero[i] + " :  " + Nome[i] + ", " + Saldo[i]);
             }
             else
